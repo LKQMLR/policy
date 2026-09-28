@@ -157,7 +157,7 @@
 <a href="/" style="text-decoration:none;"><div class="logo"><span>A</span><span>T</span><span>E</span><span>Q</span><span>O</span></div></a>
 
 <h1>Politique de confidentialité</h1>
-<p class="version"><strong>Version 1.8</strong> — En vigueur depuis le 14 septembre 2026.</p>
+<p class="version"><strong>Version 1.9</strong> — En vigueur depuis le 27 septembre 2026.</p>
 
 <h2>1. Introduction</h2>
 <p>La présente politique de confidentialité décrit comment l'application mobile <strong>ATEQO</strong> (« l'Application ») collecte, utilise et protège les données personnelles de ses utilisateurs (« vous »). Elle est rédigée conformément au Règlement (UE) 2016/679 relatif à la protection des données personnelles (« RGPD ») et à la loi française Informatique et Libertés du 6 janvier 1978 modifiée.</p>
@@ -177,6 +177,7 @@
   <thead><tr><th>Donnée</th><th>Finalité</th><th>Base légale</th></tr></thead>
   <tbody>
     <tr><td>Adresse email</td><td>Création de compte, authentification, réinitialisation du mot de passe</td><td>Exécution du contrat (Article 6.1.b RGPD)</td></tr>
+    <tr><td>Adresse email et pseudonyme (bilan hebdomadaire, cf. point 3.7)</td><td>Vous envoyer chaque semaine le bilan de ce que l'Application vous a fait gagner</td><td>Intérêt légitime (Article 6.1.f), opposable à tout moment depuis chaque e-mail</td></tr>
     <tr><td>Mot de passe</td><td>Authentification (stocké sous forme hachée, jamais en clair)</td><td>Exécution du contrat</td></tr>
     <tr><td>Pseudonyme (optionnel)</td><td>Affichage dans votre profil</td><td>Consentement (Article 6.1.a)</td></tr>
     <tr><td>Connexion via un compte Google (optionnel, alternative à l'email)</td><td>Votre nom et votre adresse email Google nous sont transmis pour créer votre compte et générer un pseudonyme initial (modifiable ensuite)</td><td>Exécution du contrat (Article 6.1.b RGPD)</td></tr>
@@ -197,6 +198,8 @@
     <tr><td>Adresse IP, type d'appareil et version d'OS</td><td>Lors des appels au serveur backend</td><td>Limitation de débit (anti-abus), logs techniques</td></tr>
     <tr><td>Langue, pays (déduit du réglage de votre appareil), date de création et date de dernière connexion du compte</td><td>À la connexion</td><td>Mémoriser votre langue entre vos appareils ; statistiques internes anonymisées (répartition langue / pays) pour améliorer l'application</td></tr>
     <tr><td>Empreinte hachée de l'identifiant de votre appareil, et nombre de tournées d'essai consommées sur cet appareil</td><td>À la connexion, sur Android</td><td>Empêcher que les tournées offertes à l'inscription se rouvrent à chaque nouveau compte créé sur le même appareil (cf. point 3.6)</td></tr>
+    <tr><td>Événements d'usage de votre compte : ouverture de l'application, première adresse ajoutée, tournée démarrée (nombre d'arrêts) ou terminée (arrêts et colis livrés, temps gagné estimé, tournée menée au bout ou interrompue), tournées offertes épuisées, affichage et fermeture de l'écran d'abonnement, étapes d'un achat. Accompagnés de la version de l'application et de la plateforme. <strong>Aucune adresse, aucune position, aucun contenu de tournée</strong></td><td>À chacune de ces étapes, si vous êtes connecté</td><td>Piloter et améliorer l'Application, vous adresser le bilan hebdomadaire (cf. point 3.7) (intérêt légitime)</td></tr>
+    <tr><td>Étapes franchies avant la création d'un compte : première ouverture, démonstration commencée et terminée, inscription envoyée et confirmée. Repérées par un identifiant d'installation tiré au hasard par l'application, qui ne désigne ni vous ni votre appareil et n'est rattaché à aucun compte</td><td>Avant l'inscription</td><td>Savoir combien de personnes découvrent l'Application et à quelle étape elles s'arrêtent (intérêt légitime)</td></tr>
     <tr><td>Rapports d'erreur techniques de l'application : nom et message de l'erreur, extrait de la pile d'appels, écran ou fonction concernés, version de l'application, plateforme, heure. Nettoyés sur l'appareil avant envoi : ni adresse e-mail, ni adresse de livraison, ni coordonnées, ni jeton. Rattachés à votre compte si vous êtes connecté</td><td>Quand une erreur survient dans l'application</td><td>Détecter et corriger les dysfonctionnements (intérêt légitime)</td></tr>
   </tbody>
 </table>
@@ -235,18 +238,28 @@
 <p>Elle ne sert ni à la publicité, ni à la mesure d'audience, ni à vous suivre d'une application à l'autre. Elle n'est transmise à aucun tiers en dehors de notre hébergeur de base de données, et elle est distincte de l'identifiant publicitaire Android, que l'application ne lit pas (cf. point 3.4).</p>
 <p><strong>Base légale</strong> : intérêt légitime de l'éditeur à prévenir l'utilisation abusive de son offre gratuite (article 6.1.f du RGPD). Vous pouvez exercer votre droit d'opposition dans les conditions décrites au point 7.</p>
 
+<h3>3.7 Bilan hebdomadaire par e-mail</h3>
+<p>Si vous avez utilisé l'Application pendant la semaine, nous pouvons vous adresser le lundi un court bilan de ce qu'elle vous a fait gagner : nombre de tournées, nombre d'arrêts et temps gagné estimé. Ces chiffres sont calculés à partir des événements d'usage décrits au point 3.2. <strong>Une semaine sans tournée, ou sans gain, ne donne lieu à aucun envoi.</strong></p>
+<p><strong>Vous pouvez refuser ces e-mails à tout moment</strong>, par le bouton présent dans chacun d'eux ou en nous écrivant. Le refus est définitif jusqu'à ce que vous nous demandiez le contraire. Il ne concerne pas les e-mails nécessaires à votre compte (confirmation d'inscription, réinitialisation du mot de passe).</p>
+<p>Pour appliquer votre choix et éviter les doubles envois, nous conservons une préférence d'envoi (un jeton de désinscription, la date et le moyen du refus) et un journal des bilans envoyés (date et chiffres annoncés). Ces e-mails sont acheminés par Resend, depuis l'Union européenne (cf. points 4 et 5).</p>
+<p><strong>Base légale</strong> : intérêt légitime de l'éditeur à informer ses utilisateurs du service rendu (article 6.1.f du RGPD), avec un droit d'opposition exerçable dans chaque message.</p>
+
+<h3>3.8 Suivi détaillé facultatif</h3>
+<p>Le réglage « Aider à améliorer ATEQO », dans l'onglet « Mon compte », est <strong>désactivé par défaut</strong>. Si vous l'activez, l'Application enregistre en plus les écrans consultés, la formule d'abonnement choisie et l'abandon ou l'échec d'un paiement, regroupés par un identifiant de session conservé en mémoire le temps de votre utilisation. Ni adresse, ni position, ni saisie ne sont enregistrées. Vous pouvez le désactiver à tout moment au même endroit.</p>
+<p><strong>Base légale</strong> : consentement (article 6.1.a du RGPD).</p>
+
 <h2>4. Destinataires de vos données</h2>
 <p>ATEQO s'appuie sur les sous-traitants techniques suivants. Aucun de ces tiers ne revend vos données. Seule la mesure décrite au point 3.5, soumise à votre consentement, poursuit une finalité publicitaire — et elle se limite à évaluer nos propres campagnes, sans jamais vous adresser de publicité.</p>
 <table>
   <thead><tr><th>Sous-traitant</th><th>Service rendu</th><th>Données transmises</th></tr></thead>
   <tbody>
-    <tr><td><strong>Supabase Inc.</strong> (États-Unis)</td><td>Hébergement de base de données + authentification</td><td>Email, mot de passe haché, pseudonyme, fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée), empreinte hachée de l'appareil et nombre de tournées d'essai consommées sur cet appareil, rapports d'erreur techniques de l'application (cf. point 3.2)</td></tr>
+    <tr><td><strong>Supabase Inc.</strong> (États-Unis)</td><td>Hébergement de base de données + authentification</td><td>Email, mot de passe haché, pseudonyme, fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée), événements d'usage et étapes avant inscription (cf. points 3.2 et 3.8), préférence et journal des e-mails (cf. point 3.7), empreinte hachée de l'appareil et nombre de tournées d'essai consommées sur cet appareil, rapports d'erreur techniques de l'application (cf. point 3.2)</td></tr>
     <tr><td><strong>Google LLC — Google Sign-In</strong> (États-Unis)</td><td>Authentification alternative à l'email</td><td>Nom et adresse email de votre compte Google, uniquement si vous choisissez cette méthode de connexion</td></tr>
     <tr><td><strong>Google LLC — Google Play Billing</strong> (États-Unis)</td><td>Traitement des paiements et des abonnements premium</td><td>Le paiement est géré par votre compte Google Play — ATEQO ne reçoit aucune donnée bancaire</td></tr>
     <tr><td><strong>RevenueCat, Inc.</strong> (États-Unis)</td><td>Gestion technique des abonnements (validation des achats, statut premium)</td><td>Identifiant de compte (anonyme) et statut d'abonnement — aucune donnée bancaire</td></tr>
     <tr><td><strong>Google LLC — Maps Platform</strong> (États-Unis)</td><td>Cartographie, géocodage, suggestions d'adresses</td><td>Adresses saisies, sessions de recherche</td></tr>
     <tr><td><strong>Vercel Inc.</strong> (États-Unis)</td><td>Hébergement du backend API</td><td>Adresse IP, headers HTTP, jetons d'authentification (validés puis non stockés)</td></tr>
-    <tr><td><strong>Resend (Plus Five Five, Inc.)</strong> (traitement en Irlande)</td><td>Acheminement des e-mails d'authentification : confirmation d'inscription et réinitialisation de mot de passe</td><td>Votre adresse email et le contenu de ces messages</td></tr>
+    <tr><td><strong>Resend (Plus Five Five, Inc.)</strong> (traitement en Irlande)</td><td>Acheminement des e-mails d'authentification (confirmation d'inscription, réinitialisation de mot de passe) et du bilan hebdomadaire (cf. point 3.7)</td><td>Votre adresse email, votre pseudonyme et le contenu de ces messages</td></tr>
     <tr><td><strong>Google LLC — Analytics for Firebase</strong> (États-Unis)</td><td>Mesure d'audience et de performance de nos campagnes publicitaires — <strong>uniquement si vous y avez consenti</strong> (cf. point 3.5)</td><td>Nom des étapes franchies et leurs compteurs, identifiant d'installation, identifiant de compte haché. Aucune adresse ni position.</td></tr>
   </tbody>
 </table>
@@ -259,7 +272,7 @@
   <li>pour les fournisseurs y adhérant : le <strong>EU-US Data Privacy Framework</strong>, jugé adéquat par la Commission européenne par décision du 10 juillet 2023.</li>
 </ul>
 <p>Ces mécanismes assurent un niveau de protection des données équivalent à celui exigé par le RGPD.</p>
-<p>L'acheminement de nos e-mails d'authentification s'effectue depuis l'<strong>Union européenne</strong> (région Irlande), sans transfert hors UE pour ce traitement. La société Resend étant établie aux États-Unis, les clauses contractuelles types s'appliquent néanmoins à la relation contractuelle.</p>
+<p>L'acheminement de nos e-mails, d'authentification comme de bilan hebdomadaire, s'effectue depuis l'<strong>Union européenne</strong> (région Irlande), sans transfert hors UE pour ce traitement. La société Resend étant établie aux États-Unis, les clauses contractuelles types s'appliquent néanmoins à la relation contractuelle.</p>
 
 <h2>6. Durée de conservation des données</h2>
 <table>
@@ -267,6 +280,8 @@
   <tbody>
     <tr><td>Compte utilisateur (email, mot de passe haché, pseudonyme, langue, pays, dates de connexion)</td><td>Tant que votre compte existe. Suppression possible <strong>directement dans l'application</strong> (onglet Compte → Gestion du compte → Supprimer le compte), sur demande par email, ou après 3 ans d'inactivité totale.</td></tr>
     <tr><td>Empreinte hachée de l'appareil et compteur de tournées d'essai (cf. point 3.6)</td><td>Le lien entre l'empreinte et votre compte est supprimé avec votre compte. L'empreinte et son compteur, qui ne désignent alors plus aucun compte, sont conservés tant que l'offre d'essai existe, afin qu'elle ne se rouvre pas sur cet appareil.</td></tr>
+    <tr><td>Événements d'usage et étapes avant inscription (cf. points 3.2 et 3.8)</td><td>25 mois, puis suppression automatique. Les événements rattachés à votre compte sont aussi supprimés avec lui.</td></tr>
+    <tr><td>Préférence d'envoi et journal des e-mails (cf. point 3.7)</td><td>Tant que votre compte existe, supprimés avec lui.</td></tr>
     <tr><td>Rapports d'erreur techniques (cf. point 3.2)</td><td>90 jours, puis suppression automatique. Supprimés avec votre compte s'ils y sont rattachés.</td></tr>
     <tr><td>Adresses, arrêts, historique de tournées</td><td>Stockés localement sur votre appareil uniquement. Effacés à la désinstallation de l'Application.</td></tr>
     <tr><td>Position GPS</td><td>Conservée en mémoire vive uniquement le temps de la navigation active. Perdue à la fin de la session.</td></tr>
@@ -303,7 +318,7 @@
   <li>votre fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée)</li>
   <li>vos préférences (langue, thème, son, vibration, briefing du matin)</li>
 </ul>
-<p>Ces données restent <strong>exclusivement sur votre appareil</strong>. Elles ne sont jamais transmises à un serveur. La désinstallation de l'Application les efface définitivement.</p>
+<p>Ces données restent <strong>exclusivement sur votre appareil</strong>. Elles ne sont jamais transmises à un serveur : seuls les compteurs décrits au point 3.2 (nombre d'arrêts, de colis, temps gagné) le sont, sans aucune adresse. La désinstallation de l'Application les efface définitivement.</p>
 <p>Les rappels du briefing du matin sont <strong>programmés localement par votre appareil</strong>, à partir de l'heure que vous avez indiquée. ATEQO ne vous envoie aucune notification depuis ses serveurs et ne conserve donc aucun jeton de notification.</p>
 <p>ATEQO n'utilise <strong>aucun cookie publicitaire</strong> et ne vous adresse aucune publicité. Le seul identifiant transmis à un tiers est celui de la mesure décrite au point 3.5, soumise à votre consentement et révocable à tout moment.</p>
 
