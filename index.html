@@ -157,7 +157,7 @@
 <a href="/" style="text-decoration:none;"><div class="logo"><span>A</span><span>T</span><span>E</span><span>Q</span><span>O</span></div></a>
 
 <h1>Politique de confidentialité</h1>
-<p class="version"><strong>Version 2.0</strong> — En vigueur depuis le 10 octobre 2026.</p>
+<p class="version"><strong>Version 2.1</strong> — En vigueur depuis le 18 octobre 2026.</p>
 
 <h2>1. Introduction</h2>
 <p>La présente politique de confidentialité décrit comment l'application mobile <strong>ATEQO</strong> (« l'Application ») collecte, utilise et protège les données personnelles de ses utilisateurs (« vous »). Elle est rédigée conformément au Règlement (UE) 2016/679 relatif à la protection des données personnelles (« RGPD ») et à la loi française Informatique et Libertés du 6 janvier 1978 modifiée.</p>
@@ -217,11 +217,11 @@
   <li>Votre nom et prénom réels — <strong>sauf si vous choisissez de vous connecter via Google</strong> : votre nom Google nous est alors transmis pour générer un pseudonyme initial, que vous pouvez modifier à tout moment</li>
   <li>Votre numéro de téléphone</li>
   <li>Votre date de naissance</li>
-  <li>Vos données bancaires (gérées directement par Google Play lors d'un achat, jamais par ATEQO)</li>
+  <li>Vos données bancaires (gérées directement par Google Play ou l'App Store d'Apple lors d'un achat, jamais par ATEQO)</li>
   <li>Vos contacts, votre calendrier, vos photos personnelles</li>
   <li>Vos données de santé ou de fitness</li>
   <li>Aucune donnée sensible (origine raciale, opinions politiques, religion, etc.)</li>
-  <li>Votre identifiant publicitaire Android&nbsp;: ATEQO ne le lit jamais et ne demande pas la permission correspondante</li>
+  <li>Votre identifiant publicitaire Android&nbsp;: ATEQO ne le lit jamais et ne demande pas la permission correspondante. Sur iPhone, l'identifiant publicitaire n'est lu que si vous l'autorisez (cf. point 3.5)</li>
   <li>Aucun profilage, aucune publicité affichée dans l'application, aucune revente de données</li>
 </ul>
 
@@ -229,11 +229,13 @@
 <p>Depuis la version 0.9.3, l'application peut mesurer les grandes étapes de votre utilisation à l'aide de <strong>Google Analytics for Firebase</strong>. Cette mesure poursuit deux finalités&nbsp;: améliorer l'application, et savoir quelles campagnes publicitaires amènent des utilisateurs qui s'en servent réellement.</p>
 <p><strong>Cette mesure est facultative et repose sur votre consentement.</strong> Elle vous est proposée sur un écran dédié, à votre première connexion, où «&nbsp;Refuser&nbsp;» et «&nbsp;Accepter&nbsp;» ont la même place, et reste modifiable à tout moment depuis l'onglet «&nbsp;Mon compte&nbsp;». Tant que vous n'avez pas consenti, aucun identifiant n'est transmis&nbsp;: le refus est la valeur par défaut, y compris au tout premier démarrage de l'application.</p>
 <p>Ce qui est transmis se limite au nom des étapes franchies et à leurs compteurs&nbsp;: ouverture de l'application, ajout d'une première adresse, démarrage et fin d'une tournée, nombre d'arrêts, affichage de l'écran d'abonnement. S'y ajoutent un identifiant d'installation et, si vous y avez consenti, un identifiant de compte transmis sous forme hachée.</p>
+<p><strong>Sur iPhone</strong>, si vous acceptez cette mesure, iOS vous demande ensuite à son tour «&nbsp;Autoriser ATEQO à suivre votre activité&nbsp;?&nbsp;» (App Tracking Transparency). La mesure n'est active que si vous acceptez les deux&nbsp;; un refus à la question d'Apple vaut refus de la mesure. Si vous l'autorisez, Google Analytics for Firebase peut aussi lire l'identifiant publicitaire de votre iPhone (IDFA). Vous pouvez retirer cette autorisation à tout moment dans les Réglages de l'iPhone, rubrique Confidentialité et sécurité, puis Suivi&nbsp;: l'application la traite alors comme un refus.</p>
 <p><strong>Aucune adresse, aucune coordonnée GPS, aucun nom de destinataire et aucun contenu de tournée n'est transmis à ce titre.</strong> Les adresses que vous saisissez ne quittent jamais votre appareil par ce canal.</p>
 <p>Le site ateqo.fr, distinct de l'application, mesure sa fréquentation à l'aide de Google Analytics. Cette mesure n'est activée qu'après votre consentement explicite et se retire à tout moment&nbsp;; elle est décrite dans les <a href="/mentions-legales/">mentions légales</a>.</p>
 
 <h3>3.6 Prévention des abus de l'offre d'essai</h3>
 <p>Depuis la version 1.0, l'application lit sur Android l'identifiant que le système attribue à ATEQO sur votre appareil (<code>ANDROID_ID</code>). <strong>Elle n'en transmet jamais la valeur</strong> : elle en calcule une empreinte par hachage SHA-256, et seule cette empreinte est envoyée à notre base de données, accompagnée du nombre de tournées d'essai déjà consommées. À partir de l'empreinte, il n'est pas possible de retrouver l'identifiant d'origine.</p>
+<p>Sur iPhone, où cet identifiant n'existe pas, l'application tire au premier lancement un identifiant aléatoire et le range dans le trousseau de l'appareil, qui le conserve même après une désinstallation. Il suit le même traitement&nbsp;: seule son empreinte SHA-256 est transmise.</p>
 <p>Cette empreinte a une seule finalité : empêcher que les tournées offertes à l'inscription se rouvrent chaque fois qu'un nouveau compte est créé sur le même appareil. Un second compte créé sur cet appareil fonctionne normalement ; il reprend simplement le décompte de l'essai là où il en était.</p>
 <p>Elle ne sert ni à la publicité, ni à la mesure d'audience, ni à vous suivre d'une application à l'autre. Elle n'est transmise à aucun tiers en dehors de notre hébergeur de base de données, et elle est distincte de l'identifiant publicitaire Android, que l'application ne lit pas (cf. point 3.4).</p>
 <p><strong>Base légale</strong> : intérêt légitime de l'éditeur à prévenir l'utilisation abusive de son offre gratuite (article 6.1.f du RGPD). Vous pouvez exercer votre droit d'opposition dans les conditions décrites au point 7.</p>
@@ -256,12 +258,14 @@
   <tbody>
     <tr><td><strong>Supabase Inc.</strong> (États-Unis)</td><td>Hébergement de base de données + authentification</td><td>Email, mot de passe haché, pseudonyme, fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée), événements d'usage et étapes avant inscription (cf. points 3.2 et 3.8), préférence et journal des e-mails (cf. point 3.7), empreinte hachée de l'appareil et nombre de tournées d'essai consommées sur cet appareil, rapports d'erreur techniques de l'application (cf. point 3.2)</td></tr>
     <tr><td><strong>Google LLC — Google Sign-In</strong> (États-Unis)</td><td>Authentification alternative à l'email</td><td>Nom et adresse email de votre compte Google, uniquement si vous choisissez cette méthode de connexion</td></tr>
+    <tr><td><strong>Apple Inc. — Connexion avec Apple</strong> (États-Unis)</td><td>Authentification alternative à l'email, sur iPhone</td><td>Adresse email de votre compte Apple (ou adresse relais masquée, si vous choisissez de la masquer) et nom, uniquement si vous choisissez cette méthode de connexion</td></tr>
     <tr><td><strong>Google LLC — Google Play Billing</strong> (États-Unis)</td><td>Traitement des paiements et des abonnements premium</td><td>Le paiement est géré par votre compte Google Play — ATEQO ne reçoit aucune donnée bancaire</td></tr>
+    <tr><td><strong>Apple Inc. — App Store</strong> (États-Unis)</td><td>Traitement des paiements et des abonnements premium, sur iPhone</td><td>Le paiement est géré par votre compte Apple — ATEQO ne reçoit aucune donnée bancaire</td></tr>
     <tr><td><strong>RevenueCat, Inc.</strong> (États-Unis)</td><td>Gestion technique des abonnements (validation des achats, statut premium)</td><td>Identifiant de compte (anonyme) et statut d'abonnement — aucune donnée bancaire</td></tr>
     <tr><td><strong>Google LLC — Maps Platform</strong> (États-Unis)</td><td>Cartographie, géocodage, suggestions d'adresses</td><td>Adresses saisies, sessions de recherche</td></tr>
     <tr><td><strong>Vercel Inc.</strong> (États-Unis)</td><td>Hébergement du backend API</td><td>Adresse IP, headers HTTP, jetons d'authentification (validés puis non stockés)</td></tr>
     <tr><td><strong>Resend (Plus Five Five, Inc.)</strong> (traitement en Irlande)</td><td>Acheminement des e-mails d'authentification (confirmation d'inscription, réinitialisation de mot de passe) et du bilan hebdomadaire (cf. point 3.7)</td><td>Votre adresse email, votre pseudonyme et le contenu de ces messages</td></tr>
-    <tr><td><strong>Google LLC — Analytics for Firebase</strong> (États-Unis)</td><td>Mesure d'audience et de performance de nos campagnes publicitaires — <strong>uniquement si vous y avez consenti</strong> (cf. point 3.5)</td><td>Nom des étapes franchies et leurs compteurs, identifiant d'installation, identifiant de compte haché. Aucune adresse ni position.</td></tr>
+    <tr><td><strong>Google LLC — Analytics for Firebase</strong> (États-Unis)</td><td>Mesure d'audience et de performance de nos campagnes publicitaires — <strong>uniquement si vous y avez consenti</strong> (cf. point 3.5)</td><td>Nom des étapes franchies et leurs compteurs, identifiant d'installation, identifiant de compte haché, et sur iPhone l'identifiant publicitaire si vous l'autorisez. Aucune adresse ni position.</td></tr>
   </tbody>
 </table>
 <p>Vos données ne sont jamais vendues, ni transmises à des courtiers en données, ni utilisées pour vous adresser de la publicité. Le seul partage à finalité publicitaire est celui décrit au point 3.5&nbsp;: il sert à mesurer l'efficacité de nos propres campagnes, il est facultatif, et vous pouvez le retirer à tout moment.</p>
@@ -287,7 +291,7 @@
     <tr><td>Adresses, arrêts, historique de tournées</td><td>Stockés localement sur votre appareil uniquement. Effacés à la désinstallation de l'Application.</td></tr>
     <tr><td>Position GPS</td><td>Conservée en mémoire vive uniquement le temps de la navigation active. Perdue à la fin de la session.</td></tr>
     <tr><td>Logs serveur (IP, headers)</td><td>30 jours maximum côté Vercel, conformément à leur politique d'hébergement standard.</td></tr>
-    <tr><td>Statut d'abonnement (via Google Play / RevenueCat)</td><td>Tant que l'abonnement est actif + durée légale comptable (10 ans pour les transactions financières).</td></tr>
+    <tr><td>Statut d'abonnement (via Google Play ou l'App Store / RevenueCat)</td><td>Tant que l'abonnement est actif + durée légale comptable (10 ans pour les transactions financières).</td></tr>
   </tbody>
 </table>
 
@@ -329,7 +333,7 @@
   <li><strong>Chiffrement en transit</strong> : toutes les communications réseau utilisent HTTPS avec TLS 1.2 minimum.</li>
   <li><strong>Mots de passe</strong> : stockés uniquement sous forme hachée (bcrypt) côté Supabase, jamais en clair.</li>
   <li><strong>Row Level Security (RLS)</strong> : politiques actives sur les tables Supabase pour garantir qu'un utilisateur ne peut accéder qu'à ses propres données.</li>
-  <li><strong>Validation des achats</strong> : les abonnements sont vérifiés directement auprès de Google Play Billing (validation côté store via RevenueCat).</li>
+  <li><strong>Validation des achats</strong> : les abonnements sont vérifiés directement auprès de Google Play Billing ou de l'App Store (validation côté store via RevenueCat).</li>
   <li><strong>Pas de stockage local de jetons sensibles</strong> : les sessions Supabase utilisent des JWT à durée limitée, renouvelés automatiquement.</li>
 </ul>
 <p>Aucun système n'est infaillible. En cas de violation de données affectant vos informations, vous serez informé dans les 72 heures suivant notre prise de connaissance, conformément à l'article 34 du RGPD.</p>
