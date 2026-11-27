@@ -157,7 +157,7 @@
 <a href="/" style="text-decoration:none;"><div class="logo"><span>A</span><span>T</span><span>E</span><span>Q</span><span>O</span></div></a>
 
 <h1>Politique de confidentialité</h1>
-<p class="version"><strong>Version 2.2</strong>, en vigueur depuis le 27 novembre 2026.</p>
+<p class="version"><strong>Version 2.3</strong>, en vigueur depuis le 27 novembre 2026.</p>
 
 <h2>1. Introduction</h2>
 <p>La présente politique de confidentialité décrit comment l'application mobile <strong>ATEQO</strong> (« l'Application ») collecte, utilise et protège les données personnelles de ses utilisateurs (« vous »). Elle est rédigée conformément au Règlement (UE) 2016/679 relatif à la protection des données personnelles (« RGPD ») et à la loi française Informatique et Libertés du 6 janvier 1978 modifiée.</p>
@@ -208,7 +208,7 @@
 <table>
   <thead><tr><th>Donnée</th><th>Traitement</th></tr></thead>
   <tbody>
-    <tr><td>Dictée vocale d'une adresse</td><td>Quand vous touchez le micro de la barre d'ajout, votre voix est traitée par le moteur de reconnaissance vocale de votre appareil. <strong>Aucun enregistrement n'est conservé ni transmis à nos serveurs</strong> : ATEQO ne reçoit que le texte reconnu, que vous validez avant qu'il rejoigne votre tournée. Le micro ne s'active que le temps de la dictée.</td></tr>
+    <tr><td>Dictée vocale d'une adresse</td><td>Quand vous touchez le micro de la barre d'ajout, votre voix est traitée par la reconnaissance vocale de votre téléphone&nbsp;: celle du système sur Android, celle d'Apple sur iPhone. Sur iPhone, Apple peut traiter l'audio sur ses propres serveurs, selon sa politique de confidentialité. <strong>Aucun enregistrement n'est conservé ni transmis à nos serveurs</strong> : ATEQO ne reçoit que le texte reconnu, que vous validez avant qu'il rejoigne votre tournée. Le micro ne s'active que le temps de la dictée.</td></tr>
   </tbody>
 </table>
 
@@ -279,22 +279,25 @@
     <tr><td><strong>Google LLC — Google Play Billing</strong> (États-Unis)</td><td>Traitement des paiements et des abonnements premium</td><td>Le paiement est géré par votre compte Google Play — ATEQO ne reçoit aucune donnée bancaire</td></tr>
     <tr><td><strong>Apple Inc. — App Store</strong> (États-Unis)</td><td>Traitement des paiements et des abonnements premium, sur iPhone</td><td>Le paiement est géré par votre compte Apple — ATEQO ne reçoit aucune donnée bancaire</td></tr>
     <tr><td><strong>RevenueCat, Inc.</strong> (États-Unis)</td><td>Gestion technique des abonnements (validation des achats, statut premium)</td><td>Identifiant de compte (anonyme) et statut d'abonnement — aucune donnée bancaire</td></tr>
-    <tr><td><strong>Google LLC — Maps Platform</strong> (États-Unis)</td><td>Cartographie, géocodage, suggestions d'adresses</td><td>Adresses saisies, sessions de recherche</td></tr>
-    <tr><td><strong>Vercel Inc.</strong> (États-Unis)</td><td>Hébergement du backend API</td><td>Adresse IP, headers HTTP, jetons d'authentification (validés puis non stockés)</td></tr>
+    <tr><td><strong>Google LLC — Maps Platform</strong> (États-Unis)</td><td>Cartographie, géocodage, suggestions d'adresses</td><td>Adresses saisies, sessions de recherche (suggestions d'adresses seulement quand la base d'adresses officielle de votre pays ne trouve pas l'adresse, voir ci-dessous) ; adresses de la tournée pour le calcul de l'itinéraire</td></tr>
+    <tr><td><strong>TomTom N.V.</strong> (Pays-Bas)</td><td>Travaux et rues fermées sur le trajet</td><td>Aucune donnée personnelle&nbsp;: notre serveur ne lui demande que des zones de carte entières, d'environ 30 km sur 40. TomTom ne reçoit ni votre compte, ni votre adresse IP, ni vos adresses, ni votre position</td></tr>
     <tr><td><strong>Resend (Plus Five Five, Inc.)</strong> (traitement en Irlande)</td><td>Acheminement des e-mails d'authentification (confirmation d'inscription, réinitialisation de mot de passe) et du bilan hebdomadaire (cf. point 3.7)</td><td>Votre adresse email, votre pseudonyme et le contenu de ces messages</td></tr>
     <tr><td><strong>Google LLC — Analytics for Firebase</strong> (États-Unis)</td><td>Mesure d'audience et de performance de nos campagnes publicitaires — <strong>uniquement si vous y avez consenti</strong> (cf. point 3.5)</td><td>Nom des étapes franchies et leurs compteurs, identifiant d'installation, identifiant de compte haché, et sur iPhone l'identifiant publicitaire si vous l'autorisez. Aucune adresse ni position.</td></tr>
   </tbody>
 </table>
 <p>Vos données ne sont jamais vendues, ni transmises à des courtiers en données, ni utilisées pour vous adresser de la publicité. Le seul partage à finalité publicitaire est celui décrit au point 3.5&nbsp;: il sert à mesurer l'efficacité de nos propres campagnes, il est facultatif, et vous pouvez le retirer à tout moment.</p>
+<p><strong>Bases d'adresses officielles.</strong> Pour trouver une adresse que vous tapez ou dictez, l'Application interroge d'abord le service public d'adresses de votre pays, choisi d'après le réglage de votre téléphone&nbsp;: Base Adresse Nationale (IGN, France), CartoCiudad (Espagne), Geolocation Vlaanderen (Belgique), Géoportail (Luxembourg), geo.admin.ch (Suisse), PDOK (Pays-Bas). Ces services reçoivent le texte de l'adresse et votre adresse IP, ainsi que, en France et aux Pays-Bas, le centre de votre tournée pour classer les résultats par distance. Ils ne reçoivent ni votre compte, ni aucun identifiant, ni votre position GPS. Ce sont des services publics, responsables de leur propre traitement.</p>
+<p><strong>Apple, dictée sur iPhone.</strong> La dictée d'une adresse sur iPhone passe par la reconnaissance vocale d'Apple (cf. point 3.3). Apple en est responsable selon sa propre politique de confidentialité.</p>
 
 <h2>5. Transferts hors de l'Union européenne</h2>
-<p>À l'exception de Resend, les sous-traitants listés ci-dessus sont basés aux États-Unis. Les transferts de données vers ces destinataires sont encadrés par :</p>
+<p>À l'exception de Resend et de TomTom, les sous-traitants listés ci-dessus sont basés aux États-Unis. Les transferts de données vers ces destinataires sont encadrés par :</p>
 <ul>
   <li>les <strong>clauses contractuelles types</strong> adoptées par la Commission européenne (décision 2021/914 du 4 juin 2021) ;</li>
   <li>pour les fournisseurs y adhérant : le <strong>EU-US Data Privacy Framework</strong>, jugé adéquat par la Commission européenne par décision du 10 juillet 2023.</li>
 </ul>
 <p>Ces mécanismes assurent un niveau de protection des données équivalent à celui exigé par le RGPD.</p>
 <p>L'acheminement de nos e-mails, d'authentification comme de bilan hebdomadaire, s'effectue depuis l'<strong>Union européenne</strong> (région Irlande), sans transfert hors UE pour ce traitement. La société Resend étant établie aux États-Unis, les clauses contractuelles types s'appliquent néanmoins à la relation contractuelle.</p>
+<p>TomTom est établi aux Pays-Bas. Les bases d'adresses officielles sont situées dans l'Union européenne ou en Suisse, pays que la Commission européenne reconnaît comme offrant une protection adéquate. Ni l'un ni l'autre ne donne lieu à un transfert vers les États-Unis.</p>
 
 <h2>6. Durée de conservation des données</h2>
 <table>
@@ -308,7 +311,7 @@
     <tr><td>Tournée en cours (adresses, arrêts, colis)</td><td>Stockée localement sur votre appareil uniquement. Effacée à la désinstallation de l'Application.</td></tr>
     <tr><td>Copie de sauvegarde : carnet d'adresses, colis reprogrammés, historique et bilans de tournée, carrière (cf. point 3.9)</td><td>Tant que votre compte existe, remplacée à chaque envoi, supprimée avec votre compte. Sur votre appareil, ces données sont aussi effacées à la désinstallation.</td></tr>
     <tr><td>Position GPS</td><td>Conservée en mémoire vive uniquement le temps de la navigation active. Perdue à la fin de la session.</td></tr>
-    <tr><td>Logs serveur (IP, headers)</td><td>30 jours maximum côté Vercel, conformément à leur politique d'hébergement standard.</td></tr>
+    <tr><td>Journaux techniques du serveur (adresse IP, en-têtes)</td><td>7 jours au plus, chez notre hébergeur Supabase.</td></tr>
     <tr><td>Statut d'abonnement (via Google Play ou l'App Store / RevenueCat)</td><td>Tant que l'abonnement est actif + durée légale comptable (10 ans pour les transactions financières).</td></tr>
   </tbody>
 </table>

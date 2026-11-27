@@ -157,7 +157,7 @@
 <a href="/" style="text-decoration:none;"><div class="logo"><span>A</span><span>T</span><span>E</span><span>Q</span><span>O</span></div></a>
 
 <h1>Privacy Policy</h1>
-<p class="version"><strong>Version 2.2</strong>, in effect since 27 November 2026.</p>
+<p class="version"><strong>Version 2.3</strong>, in effect since 27 November 2026.</p>
 
 <h2>1. Introduction</h2>
 <p>This privacy policy describes how the <strong>ATEQO</strong> mobile application (“the App”) collects, uses and protects the personal data of its users (“you”). It is drafted in accordance with Regulation (EU) 2016/679 on the protection of personal data (“GDPR”) and the French Data Protection Act (<em>loi Informatique et Libertés</em>) of 6 January 1978, as amended.</p>
@@ -208,7 +208,7 @@
 <table>
   <thead><tr><th>Data</th><th>Processing</th></tr></thead>
   <tbody>
-    <tr><td>Voice dictation of an address</td><td>When you tap the microphone in the add bar, your voice is processed by your device's own speech recognition engine. <strong>No recording is kept or sent to our servers</strong>: ATEQO only receives the recognised text, which you confirm before it joins your route. The microphone is only active for the length of the dictation.</td></tr>
+    <tr><td>Voice dictation of an address</td><td>When you tap the microphone in the add bar, your voice is processed by your phone's speech recognition: the system's on Android, Apple's on iPhone. On iPhone, Apple may process the audio on its own servers, under its own privacy policy. <strong>No recording is kept or sent to our servers</strong>: ATEQO only receives the recognised text, which you confirm before it joins your route. The microphone is only active for the length of the dictation.</td></tr>
   </tbody>
 </table>
 
@@ -279,22 +279,25 @@
     <tr><td><strong>Google LLC — Google Play Billing</strong> (United States)</td><td>Processing of premium payments and subscriptions</td><td>Payment is handled by your Google Play account — ATEQO receives no banking data</td></tr>
     <tr><td><strong>Apple Inc. — App Store</strong> (United States)</td><td>Processing of premium payments and subscriptions, on iPhone</td><td>Payment is handled by your Apple account — ATEQO receives no banking data</td></tr>
     <tr><td><strong>RevenueCat, Inc.</strong> (United States)</td><td>Technical subscription management (purchase validation, premium status)</td><td>Account identifier (anonymous) and subscription status — no banking data</td></tr>
-    <tr><td><strong>Google LLC — Maps Platform</strong> (United States)</td><td>Mapping, geocoding, address suggestions</td><td>Addresses entered, search sessions</td></tr>
-    <tr><td><strong>Vercel Inc.</strong> (United States)</td><td>Hosting of the backend API</td><td>IP address, HTTP headers, authentication tokens (validated then not stored)</td></tr>
+    <tr><td><strong>Google LLC — Maps Platform</strong> (United States)</td><td>Mapping, geocoding, address suggestions</td><td>Addresses entered, search sessions (address suggestions only when your country's official address database cannot find the address, see below); route addresses for calculating the itinerary</td></tr>
+    <tr><td><strong>TomTom N.V.</strong> (Netherlands)</td><td>Roadworks and closed streets along the route</td><td>No personal data: our server only requests whole map areas of about 30 km by 40 km. TomTom receives neither your account, nor your IP address, nor your addresses, nor your position</td></tr>
     <tr><td><strong>Resend (Plus Five Five, Inc.)</strong> (processing in Ireland)</td><td>Delivery of authentication emails (signup confirmation, password reset) and of the weekly summary (see section 3.7)</td><td>Your email address, your username and the content of those messages</td></tr>
     <tr><td><strong>Google LLC — Analytics for Firebase</strong> (United States)</td><td>Audience measurement and performance of our advertising campaigns — <strong>only if you consented</strong> (see section 3.5)</td><td>Names of the steps reached and their counters, installation identifier, hashed account identifier, and on iPhone the advertising identifier if you allow it. No address, no location.</td></tr>
   </tbody>
 </table>
 <p>Your data is never sold, never passed to data brokers, and never used to send you advertising. The only sharing for an advertising purpose is the one described in section 3.5: it measures the effectiveness of our own campaigns, it is optional, and you can withdraw it at any time.</p>
+<p><strong>Official address databases.</strong> To find an address you type or dictate, the App first queries the public address service of your country, chosen from your phone's settings: Base Adresse Nationale (IGN, France), CartoCiudad (Spain), Geolocation Vlaanderen (Belgium), Géoportail (Luxembourg), geo.admin.ch (Switzerland), PDOK (Netherlands). These services receive the address text and your IP address, and, in France and the Netherlands, the centre of your route to rank results by distance. They receive neither your account, nor any identifier, nor your GPS position. They are public services, responsible for their own processing.</p>
+<p><strong>Apple, dictation on iPhone.</strong> Dictating an address on iPhone uses Apple's speech recognition (see section 3.3). Apple is responsible for it under its own privacy policy.</p>
 
 <h2>5. Transfers outside the European Union</h2>
-<p>With the exception of Resend, the sub-processors listed above are based in the United States. Transfers of data to these recipients are governed by:</p>
+<p>With the exception of Resend and TomTom, the sub-processors listed above are based in the United States. Transfers of data to these recipients are governed by:</p>
 <ul>
   <li>the <strong>standard contractual clauses</strong> adopted by the European Commission (decision 2021/914 of 4 June 2021);</li>
   <li>for providers that adhere to it: the <strong>EU-US Data Privacy Framework</strong>, deemed adequate by the European Commission in its decision of 10 July 2023.</li>
 </ul>
 <p>These mechanisms ensure a level of data protection equivalent to that required by the GDPR.</p>
 <p>Our emails, both authentication emails and weekly summaries, are delivered from within the <strong>European Union</strong> (Ireland region), with no transfer outside the EU for that processing. As Resend is a company established in the United States, the standard contractual clauses nonetheless apply to the contractual relationship.</p>
+<p>TomTom is established in the Netherlands. The official address databases are located in the European Union or in Switzerland, a country the European Commission recognises as providing adequate protection. Neither involves any transfer to the United States.</p>
 
 <h2>6. Data retention periods</h2>
 <table>
@@ -308,7 +311,7 @@
     <tr><td>Current route (addresses, stops, parcels)</td><td>Stored locally on your device only. Erased when the App is uninstalled.</td></tr>
     <tr><td>Backup copy: address book, rescheduled parcels, route history and reports, career (see section 3.9)</td><td>As long as your account exists, replaced at each upload, deleted with your account. On your device, this data is also erased when the App is uninstalled.</td></tr>
     <tr><td>GPS location</td><td>Held in RAM only for the duration of active navigation. Lost at the end of the session.</td></tr>
-    <tr><td>Server logs (IP, headers)</td><td>30 days maximum on Vercel's side, in accordance with their standard hosting policy.</td></tr>
+    <tr><td>Server technical logs (IP address, headers)</td><td>7 days at most, at our host Supabase.</td></tr>
     <tr><td>Subscription status (via Google Play or the App Store / RevenueCat)</td><td>For as long as the subscription is active + the statutory accounting period (10 years for financial transactions).</td></tr>
   </tbody>
 </table>
