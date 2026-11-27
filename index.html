@@ -157,7 +157,7 @@
 <a href="/" style="text-decoration:none;"><div class="logo"><span>A</span><span>T</span><span>E</span><span>Q</span><span>O</span></div></a>
 
 <h1>Politique de confidentialité</h1>
-<p class="version"><strong>Version 2.1</strong> — En vigueur depuis le 18 octobre 2026.</p>
+<p class="version"><strong>Version 2.2</strong>, en vigueur depuis le 27 novembre 2026.</p>
 
 <h2>1. Introduction</h2>
 <p>La présente politique de confidentialité décrit comment l'application mobile <strong>ATEQO</strong> (« l'Application ») collecte, utilise et protège les données personnelles de ses utilisateurs (« vous »). Elle est rédigée conformément au Règlement (UE) 2016/679 relatif à la protection des données personnelles (« RGPD ») et à la loi française Informatique et Libertés du 6 janvier 1978 modifiée.</p>
@@ -251,12 +251,29 @@
 <p>Cette analyse est <strong>activée par défaut</strong>. Vous pouvez vous y opposer à tout moment, sans avoir à vous justifier, par le réglage «&nbsp;Développer et améliorer l'application&nbsp;» de l'onglet «&nbsp;Mon compte&nbsp;», rubrique Informations&nbsp;: l'enregistrement cesse aussitôt. Si vous aviez refusé ce réglage dans une version précédente, votre refus est conservé.</p>
 <p><strong>Base légale</strong> : intérêt légitime de l'éditeur à améliorer son service (article 6.1.f du RGPD), avec un droit d'opposition exerçable dans l'Application.</p>
 
+<h3>3.9 Sauvegarde de vos données de travail</h3>
+<p>Depuis la version 1.0.18, l'Application garde sur notre serveur une copie de vos données de travail. Elle vous permet de les retrouver sur un nouveau téléphone, après une réinstallation de l'Application, ou sur un second téléphone connecté au même compte&nbsp;: les deux téléphones partagent alors les mêmes données.</p>
+<p><strong>Ce qui est copié</strong>&nbsp;:</p>
+<ul>
+  <li>votre carnet d'adresses et ses pages de tournées enregistrées&nbsp;;</li>
+  <li>vos colis reprogrammés et retours dépôt (Mes RDV)&nbsp;;</li>
+  <li>l'historique de vos tournées et les 30 derniers bilans de tournée terminés&nbsp;;</li>
+  <li>votre carrière (nombre de tournées, d'arrêts et de colis cumulés).</li>
+</ul>
+<p>Ces données contiennent les <strong>adresses de vos clients</strong>, leurs coordonnées géographiques, les noms de lieux et les notes que vous avez écrits, le nombre de colis, l'issue de chaque livraison et son heure, ainsi que l'adresse de départ de chaque tournée enregistrée ou terminée, qui peut être votre dépôt ou votre domicile.</p>
+<p><strong>Ce qui n'est pas copié</strong>&nbsp;: la tournée en cours, tant qu'elle n'est pas terminée (seul son bilan l'est ensuite), votre position GPS et vos préférences d'affichage.</p>
+<p><strong>Quand</strong>&nbsp;: la copie est envoyée une trentaine de secondes après chaque changement, au début et à la fin d'une tournée, et quand votre téléphone retrouve le réseau. Chaque envoi remplace la copie précédente&nbsp;: nous ne gardons pas d'anciennes versions. Ce que vous supprimez sur votre téléphone est aussi retiré de la copie.</p>
+<p><strong>Où</strong>&nbsp;: dans notre base de données hébergée par Supabase, dans l'Union européenne (Francfort, Allemagne). Seul votre compte peut lire sa copie&nbsp;; elle n'est transmise à aucun autre tiers et ne sert à rien d'autre qu'à vous rendre vos données.</p>
+<p><strong>Combien de temps</strong>&nbsp;: tant que votre compte existe. La copie est effacée en même temps que votre compte, que vous pouvez supprimer directement dans l'Application (onglet Mon compte, Gestion du compte, Supprimer le compte) ou depuis la page <a href="/policy/delete-account.html">Supprimer mon compte</a>. Vous pouvez aussi nous demander par e-mail une copie de ces données ou leur effacement (cf. point 7).</p>
+<p><strong>Données de vos clients</strong>&nbsp;: les adresses que vous enregistrez concernent des personnes que vous livrez. Nous ne les utilisons que pour vous rendre ce service, nous ne les consultons pas sauf à votre demande (assistance) et ne les rapprochons d'aucune autre donnée. Il vous appartient de n'y écrire que ce qui est utile à vos livraisons, en particulier dans les notes.</p>
+<p><strong>Base légale</strong> : exécution du contrat (article 6.1.b du RGPD) pour vos propres données&nbsp;; intérêt légitime (article 6.1.f) pour les adresses de vos clients, limitées à ce qui sert à organiser vos livraisons.</p>
+
 <h2>4. Destinataires de vos données</h2>
 <p>ATEQO s'appuie sur les sous-traitants techniques suivants. Aucun de ces tiers ne revend vos données. Seule la mesure décrite au point 3.5, soumise à votre consentement, poursuit une finalité publicitaire — et elle se limite à évaluer nos propres campagnes, sans jamais vous adresser de publicité.</p>
 <table>
   <thead><tr><th>Sous-traitant</th><th>Service rendu</th><th>Données transmises</th></tr></thead>
   <tbody>
-    <tr><td><strong>Supabase Inc.</strong> (États-Unis)</td><td>Hébergement de base de données + authentification</td><td>Email, mot de passe haché, pseudonyme, fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée), événements d'usage et étapes avant inscription (cf. points 3.2 et 3.8), préférence et journal des e-mails (cf. point 3.7), empreinte hachée de l'appareil et nombre de tournées d'essai consommées sur cet appareil, rapports d'erreur techniques de l'application (cf. point 3.2)</td></tr>
+    <tr><td><strong>Supabase Inc.</strong> (États-Unis)</td><td>Hébergement de base de données + authentification</td><td>Email, mot de passe haché, pseudonyme, fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée), événements d'usage et étapes avant inscription (cf. points 3.2 et 3.8), préférence et journal des e-mails (cf. point 3.7), empreinte hachée de l'appareil et nombre de tournées d'essai consommées sur cet appareil, rapports d'erreur techniques de l'application (cf. point 3.2), copie de sauvegarde de vos données de travail, adresses de vos clients comprises (cf. point 3.9). Base de données hébergée dans l'Union européenne (Francfort)</td></tr>
     <tr><td><strong>Google LLC — Google Sign-In</strong> (États-Unis)</td><td>Authentification alternative à l'email</td><td>Nom et adresse email de votre compte Google, uniquement si vous choisissez cette méthode de connexion</td></tr>
     <tr><td><strong>Apple Inc. — Connexion avec Apple</strong> (États-Unis)</td><td>Authentification alternative à l'email, sur iPhone</td><td>Adresse email de votre compte Apple (ou adresse relais masquée, si vous choisissez de la masquer) et nom, uniquement si vous choisissez cette méthode de connexion</td></tr>
     <tr><td><strong>Google LLC — Google Play Billing</strong> (États-Unis)</td><td>Traitement des paiements et des abonnements premium</td><td>Le paiement est géré par votre compte Google Play — ATEQO ne reçoit aucune donnée bancaire</td></tr>
@@ -288,7 +305,8 @@
     <tr><td>Événements d'usage et étapes avant inscription (cf. points 3.2 et 3.8)</td><td>25 mois, puis suppression automatique. Les événements rattachés à votre compte sont aussi supprimés avec lui.</td></tr>
     <tr><td>Préférence d'envoi et journal des e-mails (cf. point 3.7)</td><td>Tant que votre compte existe, supprimés avec lui.</td></tr>
     <tr><td>Rapports d'erreur techniques (cf. point 3.2)</td><td>90 jours, puis suppression automatique. Supprimés avec votre compte s'ils y sont rattachés.</td></tr>
-    <tr><td>Adresses, arrêts, historique de tournées</td><td>Stockés localement sur votre appareil uniquement. Effacés à la désinstallation de l'Application.</td></tr>
+    <tr><td>Tournée en cours (adresses, arrêts, colis)</td><td>Stockée localement sur votre appareil uniquement. Effacée à la désinstallation de l'Application.</td></tr>
+    <tr><td>Copie de sauvegarde : carnet d'adresses, colis reprogrammés, historique et bilans de tournée, carrière (cf. point 3.9)</td><td>Tant que votre compte existe, remplacée à chaque envoi, supprimée avec votre compte. Sur votre appareil, ces données sont aussi effacées à la désinstallation.</td></tr>
     <tr><td>Position GPS</td><td>Conservée en mémoire vive uniquement le temps de la navigation active. Perdue à la fin de la session.</td></tr>
     <tr><td>Logs serveur (IP, headers)</td><td>30 jours maximum côté Vercel, conformément à leur politique d'hébergement standard.</td></tr>
     <tr><td>Statut d'abonnement (via Google Play ou l'App Store / RevenueCat)</td><td>Tant que l'abonnement est actif + durée légale comptable (10 ans pour les transactions financières).</td></tr>
@@ -323,7 +341,7 @@
   <li>votre fiche personnelle (heure de prise de service, jours travaillés, volume moyen d'une tournée)</li>
   <li>vos préférences (langue, thème, son, vibration, briefing du matin)</li>
 </ul>
-<p>Ces données restent <strong>exclusivement sur votre appareil</strong>. Elles ne sont jamais transmises à un serveur : seuls les compteurs décrits au point 3.2 (nombre d'arrêts, de colis, temps gagné) le sont, sans aucune adresse. La désinstallation de l'Application les efface définitivement.</p>
+<p>Votre appareil reste la référence pour ces données. La tournée en cours et vos préférences ne sont gardées que sur l'appareil. Votre fiche personnelle est aussi enregistrée avec votre compte (cf. point 4). Votre carnet d'adresses, vos colis reprogrammés, l'historique et les bilans de vos tournées et votre carrière sont en plus copiés sur notre serveur, comme décrit au point 3.9. La désinstallation de l'Application efface les données de l'appareil&nbsp;; la copie du serveur, elle, est effacée avec votre compte.</p>
 <p>Les rappels du briefing du matin sont <strong>programmés localement par votre appareil</strong>, à partir de l'heure que vous avez indiquée. ATEQO ne vous envoie aucune notification depuis ses serveurs et ne conserve donc aucun jeton de notification.</p>
 <p>ATEQO n'utilise <strong>aucun cookie publicitaire</strong> et ne vous adresse aucune publicité. Le seul identifiant transmis à un tiers est celui de la mesure décrite au point 3.5, soumise à votre consentement et révocable à tout moment.</p>
 

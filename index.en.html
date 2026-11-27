@@ -157,7 +157,7 @@
 <a href="/" style="text-decoration:none;"><div class="logo"><span>A</span><span>T</span><span>E</span><span>Q</span><span>O</span></div></a>
 
 <h1>Privacy Policy</h1>
-<p class="version"><strong>Version 2.1</strong> — In effect since 18 October 2026.</p>
+<p class="version"><strong>Version 2.2</strong>, in effect since 27 November 2026.</p>
 
 <h2>1. Introduction</h2>
 <p>This privacy policy describes how the <strong>ATEQO</strong> mobile application (“the App”) collects, uses and protects the personal data of its users (“you”). It is drafted in accordance with Regulation (EU) 2016/679 on the protection of personal data (“GDPR”) and the French Data Protection Act (<em>loi Informatique et Libertés</em>) of 6 January 1978, as amended.</p>
@@ -251,12 +251,29 @@
 <p>This analysis is <strong>on by default</strong>. You can object to it at any time, without giving a reason, through the “Develop and improve the app” setting in the “My account” tab, under Information: recording stops immediately. If you had refused this setting in an earlier version, your refusal is kept.</p>
 <p><strong>Legal basis</strong>: the publisher's legitimate interest in improving its service (Article 6(1)(f) GDPR), with a right to object that can be exercised in the App.</p>
 
+<h3>3.9 Backup of your work data</h3>
+<p>Since version 1.0.18, the App keeps a copy of your work data on our server. It lets you get your data back on a new phone, after reinstalling the App, or on a second phone signed in to the same account: both phones then share the same data.</p>
+<p><strong>What is copied</strong>:</p>
+<ul>
+  <li>your address book and its saved route pages;</li>
+  <li>your rescheduled parcels and returns to depot (My appointments);</li>
+  <li>your route history and your 30 most recent completed route reports;</li>
+  <li>your career (cumulative number of routes, stops and parcels).</li>
+</ul>
+<p>This data contains <strong>your customers' addresses</strong>, their geographic coordinates, the place names and notes you wrote, the number of parcels, the outcome and time of each delivery, and the starting address of each saved or completed route, which may be your depot or your home.</p>
+<p><strong>What is not copied</strong>: the current route, until it is finished (only its report is copied afterwards), your GPS position and your display preferences.</p>
+<p><strong>When</strong>: the copy is sent about thirty seconds after each change, at the start and end of a route, and when your phone gets its network back. Each upload replaces the previous copy: we do not keep older versions. Whatever you delete on your phone is also removed from the copy.</p>
+<p><strong>Where</strong>: in our database hosted by Supabase, in the European Union (Frankfurt, Germany). Only your account can read its copy; it is shared with no other third party and is used for nothing other than giving your data back to you.</p>
+<p><strong>How long</strong>: as long as your account exists. The copy is erased together with your account, which you can delete directly in the App (Account tab, Account management, Delete account) or from the <a href="/policy/delete-account.html">Delete my account</a> page. You can also ask us by email for a copy of this data or for its erasure (see section 7).</p>
+<p><strong>Your customers' data</strong>: the addresses you save relate to people you deliver to. We use them only to provide this service to you, we do not look at them unless you ask us to (support), and we do not match them with any other data. It is up to you to write only what is useful for your deliveries, especially in notes.</p>
+<p><strong>Legal basis</strong>: performance of the contract (Article 6(1)(b) GDPR) for your own data; legitimate interest (Article 6(1)(f)) for your customers' addresses, limited to what is needed to organise your deliveries.</p>
+
 <h2>4. Recipients of your data</h2>
 <p>ATEQO relies on the following technical sub-processors. None of these third parties resells your data. Only the measurement described in section 3.5, subject to your consent, serves an advertising purpose — and it is limited to evaluating our own campaigns, without ever sending you advertising.</p>
 <table>
   <thead><tr><th>Sub-processor</th><th>Service provided</th><th>Data transmitted</th></tr></thead>
   <tbody>
-    <tr><td><strong>Supabase Inc.</strong> (United States)</td><td>Database hosting + authentication</td><td>Email, hashed password, username, personal profile (start-of-shift time, working days, average route size), usage events and pre-signup steps (see sections 3.2 and 3.8), email preference and log (see section 3.7), hashed device fingerprint and the number of trial routes used on that device, technical error reports from the App (see section 3.2)</td></tr>
+    <tr><td><strong>Supabase Inc.</strong> (United States)</td><td>Database hosting + authentication</td><td>Email, hashed password, username, personal profile (start-of-shift time, working days, average route size), usage events and pre-signup steps (see sections 3.2 and 3.8), email preference and log (see section 3.7), hashed device fingerprint and the number of trial routes used on that device, technical error reports from the App (see section 3.2), backup copy of your work data, including your customers' addresses (see section 3.9). Database hosted in the European Union (Frankfurt)</td></tr>
     <tr><td><strong>Google LLC — Google Sign-In</strong> (United States)</td><td>Alternative authentication to email</td><td>Name and email address of your Google account, only if you choose this sign-in method</td></tr>
     <tr><td><strong>Apple Inc. — Sign in with Apple</strong> (United States)</td><td>Alternative authentication to email, on iPhone</td><td>Email address of your Apple account (or a hidden relay address, if you choose to hide it) and name, only if you choose this sign-in method</td></tr>
     <tr><td><strong>Google LLC — Google Play Billing</strong> (United States)</td><td>Processing of premium payments and subscriptions</td><td>Payment is handled by your Google Play account — ATEQO receives no banking data</td></tr>
@@ -288,7 +305,8 @@
     <tr><td>Usage events and pre-signup steps (see sections 3.2 and 3.8)</td><td>25 months, then deleted automatically. Events linked to your account are also deleted along with it.</td></tr>
     <tr><td>Sending preference and email log (see section 3.7)</td><td>As long as your account exists, deleted along with it.</td></tr>
     <tr><td>Technical error reports (see section 3.2)</td><td>90 days, then deleted automatically. Deleted along with your account if linked to it.</td></tr>
-    <tr><td>Addresses, stops, route history</td><td>Stored locally on your device only. Erased when the App is uninstalled.</td></tr>
+    <tr><td>Current route (addresses, stops, parcels)</td><td>Stored locally on your device only. Erased when the App is uninstalled.</td></tr>
+    <tr><td>Backup copy: address book, rescheduled parcels, route history and reports, career (see section 3.9)</td><td>As long as your account exists, replaced at each upload, deleted with your account. On your device, this data is also erased when the App is uninstalled.</td></tr>
     <tr><td>GPS location</td><td>Held in RAM only for the duration of active navigation. Lost at the end of the session.</td></tr>
     <tr><td>Server logs (IP, headers)</td><td>30 days maximum on Vercel's side, in accordance with their standard hosting policy.</td></tr>
     <tr><td>Subscription status (via Google Play or the App Store / RevenueCat)</td><td>For as long as the subscription is active + the statutory accounting period (10 years for financial transactions).</td></tr>
@@ -323,7 +341,7 @@
   <li>your personal profile (start-of-shift time, working days, average route size)</li>
   <li>your preferences (language, theme, sound, vibration, morning briefing)</li>
 </ul>
-<p>This data remains <strong>exclusively on your device</strong>. It is never transmitted to a server: only the counters described in section 3.2 (number of stops and parcels, time saved) are, without any address. Uninstalling the App erases it permanently.</p>
+<p>Your device remains the reference for this data. The current route and your preferences are kept on the device only. Your personal profile is also stored with your account (see section 4). Your address book, rescheduled parcels, route history and reports and your career are additionally copied to our server, as described in section 3.9. Uninstalling the App erases the data on the device; the server copy is erased with your account.</p>
 <p>Morning briefing reminders are <strong>scheduled locally by your device</strong>, from the time you provided. ATEQO never sends you a notification from its servers and therefore stores no notification token.</p>
 <p>ATEQO uses <strong>no advertising cookies</strong> and never sends you advertising. The only identifier shared with a third party is the one used for the measurement described in section 3.5, which is subject to your consent and revocable at any time.</p>
 
